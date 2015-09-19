@@ -1,0 +1,17 @@
+
+link collected points in clear documentation to the documentation of collected points
+
+in documentation of collectedCount see setMinPointsPerComponent.
+
+collectedCount: minPointsPerComponent, per compopent or per property set?
+
+link to estimateDecompositon
+
+
+
+blackbox parameter space nach vorne
+
+
+für counts by count ein plack box parameter space beispiel
+
+countsByCount sollte tally zurückgeben
