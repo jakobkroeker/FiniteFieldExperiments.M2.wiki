@@ -14,4 +14,4 @@ blackbox parameter space nach vorne
 
 für counts by count ein plack box parameter space beispiel
 
-countsByCount sollte tally zurückgeben
+countsByCount sollte tally zurückgeben ?
