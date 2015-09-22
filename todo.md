@@ -9,7 +9,8 @@ link to estimateDecompositon
 
 
 
-blackbox parameter space nach vorne
+blackbox parameter space example more prominent and on first page
+of BlackBoxIdeals
 
 
 für counts by count ein plack box parameter space beispiel
