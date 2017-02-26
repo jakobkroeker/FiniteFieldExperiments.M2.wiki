@@ -16,5 +16,38 @@ have points with no componentAt result and at the same time evaluet to zero, we 
 
 
 
+Design draft:
+
+we have to differ between an interpolator and interpolation(?)
+an interpolation know its interpolator.
+Interface: 
+Interpolator.interpolate(BB,options)
+Interpolator.interpolateAt(BB,point, options)
+Interpolator.refine(interpolation, options) (refine if necessary)
+Interpolator.refine(interpolation,point, options) (refine if necessary)
+Interpolator.sameComponentAt
+interpolation.isOnComponent()
+interpolation.componentByName()
+interpolation.componentsAt()
+interpolation.componentsAt()
+interpolation.renameComponent()
+interpolation.rankDefect
+
+Interpolation knows the black box and the interpolator
+
+The interpolator knows only the black box
+=> so the interpolated ideal knows its interpolation? (parent)
+
+--unterschied zu funktionaler programmierung: bei funktionaler programmierung mssen 
+Parameter jedesmal mit angegeben werden: eine FUnktion oder methode kennt keinen Zustand.
+(z.B. genauigkeit der Berechnung)
+
+
+component.setName
+
+
+
+
+
 
 
