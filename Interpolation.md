@@ -36,6 +36,9 @@ monomial degree for interpolation could be a function of
 
 - can we construct an optimal jet ?
 
+- improvement: we could choose precision for sameComponent depending on properties  the point we want 
+to check (e.g. its codimension)
+
 Design draft:
 
 we have to differ between an interpolator and interpolation(?)
