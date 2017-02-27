@@ -12,9 +12,29 @@ Check if that can happen at all.
 the monomial degree and the lift precision for the bigger component. Also track an "we are certainly not done" state in the interpolator (or blackbox) in `decompositionCertainlyIncomplete` . The user may ask for that info.
 Same for Experiment: if we had ran an experiment and asked for componentsAt property, we might have an estimate 
 for the number of components, or ComponentRankAt-VarietyRankAt (rankDefectAt) (for smooth points). Also if we
-have points with no componentAt result and at the same time evaluet to zero, we are not done.
+have points with no componentAt result and at the same time evaluated to zero, we are not done.
+
+If for significantly many (smooth) points we get a coincidence of two components in the experiment,
+and the statistics confirm that it is in fact only one component, merge them
+
+- now we come to the lift length used for component interpolation.
+Currenlty the default is to use rank source mons + 10, but maybe we should give the user
+the possibility to set a hard value . 
+A jetLength for interpolation interface could be a function of 
+`jetLengthForInterpolation(BlackBox, point, interpolation, monomialDegree)`
+monomial degree for interpolation could be a function of 
+`monomialDegreeForInterpolation(BlackBox, point, interpolation)`
 
 
+
+
+- during an experiment a component could be marked as certainlyNotDone
+
+
+
+- JetSet could sum up the total length of all jets in the jetset
+
+- can we construct an optimal jet ?
 
 Design draft:
 
