@@ -25,3 +25,7 @@ Proposal for centerfocus: for example, one thread computes the focal values s1 f
 - read how to design algorithms for graphic cards.
 
 
+- the centerfocus implementation in C++ shows that if a cas/implementation is not well suited for a certain task, 
+or does not utilize the hardware specifics (e.g. sse operations) it mostly produces heat. But the speed is not for free. The question is, is an optimization worthwhile? I do not know...
+
+
