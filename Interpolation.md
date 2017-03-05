@@ -70,6 +70,10 @@ Parameter jedesmal mit angegeben werden: eine FUnktion oder methode kennt keinen
 component.setName
 
 
+When estimating number of components, incorrecly computed jacobian rank ( at singular point) 
+implies incorrect counts. Question: can we construct an example where incorrect classifying of singular
+points leads to significant wrong estimate for number of components.
+Remark: when we have an incorrect rank, we assign the point to a bigger dimension components, thus the error should be negliglible most of the time?
 
 
 
